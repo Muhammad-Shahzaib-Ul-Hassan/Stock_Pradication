@@ -1,0 +1,19 @@
+---------TASK ALGURITHOM-----------
+
+PURPOSE:
+-------
+        Use historical stock data to predict the next day closing price.
+
+1. Select TASK (like tasla, apple)
+2. Load historical data using the yfinance library.
+3. Use features (like Open, High, Low, and Volume) to predict the next Close price.
+4. Train a Linear Regression or Random Forest model.
+5. Train a Linear Regression or Random Forest model.
+
+Skills: 
+------
+        ● Time series data handling
+        ● Regression modeling
+
+        ● Data fetching using APIs (yfinance)
+        ● Plotting predictions vs real data
